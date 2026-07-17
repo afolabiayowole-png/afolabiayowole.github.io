@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayowole Afolabi — Marketing & Communications Strategist</title>
+<meta name="description" content="Ayowole Afolabi — Marketing & Communications Strategist. Brand strategy, product marketing and creative direction for fintech and financial services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0F1626;
+    --ink-2:#151F38;
+    --panel:#182544;
+    --panel-line:rgba(255,255,255,.09);
+    --paper:#F7F5EF;
+    --paper-2:#EFEBDF;
+    --paper-line:rgba(15,22,38,.10);
+    --gold:#C9A15A;
+    --gold-soft:rgba(201,161,90,.16);
+    --teal:#1C7A72;
+    --teal-soft:rgba(28,122,114,.14);
+    --text-dark:#E8E6DD;
+    --text-dark-muted:#9AA3BC;
+    --text-light:#1B2233;
+    --text-light-muted:#5B5F6E;
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono:'IBM Plex Mono', 'Courier New', monospace;
+    --maxw:1180px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--text-light);
+    font-family:var(--sans);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 32px;}
+  @media (max-width:640px){ .wrap{padding:0 20px;} }
+
+  .eyebrow{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    width:22px; height:1px; background:var(--gold);
+    display:inline-block;
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:100;
+    background:rgba(15,22,38,.72);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--panel-line);
+  }
+  .nav{
+    max-width:var(--maxw); margin:0 auto; padding:0 32px;
+    height:64px; display:flex; align-items:center; justify-content:space-between;
+  }
+  .nav-mark{
+    font-family:var(--serif); font-weight:700; font-size:19px; color:var(--text-dark);
+    letter-spacing:.01em;
+  }
+  .nav-mark span{color:var(--gold);}
+  .nav-links{display:flex; gap:30px; list-style:none; margin:0; padding:0;}
+  .nav-links a{
+    color:var(--text-dark-muted); text-decoration:none; font-size:13.5px; font-weight:500;
+    transition:color .2s;
+  }
+  .nav-links a:hover{color:var(--text-dark);}
+  .nav-cta{
+    font-family:var(--mono); font-size:12.5px; color:var(--ink); background:var(--gold);
+    padding:9px 16px; border-radius:2px; text-decoration:none; letter-spacing:.03em;
+    transition:transform .2s, box-shadow .2s;
+  }
+  .nav-cta:hover{transform:translateY(-1px); box-shadow:0 6px 16px rgba(201,161,90,.35);}
+  .nav-toggle{display:none; background:none; border:none; color:var(--text-dark); font-size:22px; cursor:pointer;}
+
+  @media (max-width:820px){
+    .nav-links{
+      position:fixed; top:64px; left:0; right:0; bottom:0;
+      background:var(--ink); flex-direction:column; padding:36px 32px; gap:22px;
+      transform:translateX(100%); transition:transform .35s ease; height:calc(100vh - 64px);
+    }
+    .nav-links.open{transform:translateX(0);}
+    .nav-links a{font-size:20px;}
+    .nav-toggle{display:block;}
+    .nav-cta{display:none;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(ellipse 900px 500px at 88% -10%, rgba(201,161,90,.16), transparent 60%),
+      var(--ink);
+    padding:168px 0 120px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.25fr .75fr; gap:60px; align-items:center;
+  }
+  @media (max-width:900px){
+    .hero-grid{grid-template-columns:1fr; gap:40px;}
+    .seal-wrap{order:-1; height:200px;}
+    .seal{width:170px; height:170px;}
+    .seal-core{width:100px; height:100px; font-size:32px;}
+    .seal-ring{inset:10px;}
+  }
+  .hero h1{
+    font-family:var(--serif); font-weight:600; color:var(--text-dark);
+    font-size:clamp(48px, 6.6vw, 84px); line-height:1.02; margin:22px 0 0; letter-spacing:-.01em;
+  }
+  .hero h1 em{font-style:italic; color:var(--gold); font-weight:500;}
+  .hero .role{
+    font-family:var(--serif); font-style:italic; font-weight:500;
+    color:var(--gold); font-size:clamp(19px,2.2vw,24px); margin:20px 0 0;
+  }
+  .hero p.lead{
+    color:var(--text-dark-muted); font-size:16.5px; line-height:1.7; max-width:520px; margin:22px 0 0;
+  }
+  .hero-ctas{display:flex; gap:14px; margin-top:38px; flex-wrap:wrap;}
+  .btn{
+    font-family:var(--mono); font-size:13px; letter-spacing:.03em;
+    padding:14px 24px; border-radius:2px; text-decoration:none; display:inline-flex; align-items:center; gap:8px;
+    transition:transform .2s, box-shadow .2s, background .2s, color .2s;
+  }
+  .btn-primary{background:var(--gold); color:var(--ink);}
+  .btn-primary:hover{transform:translateY(-1px); box-shadow:0 10px 24px rgba(201,161,90,.3);}
+  .btn-ghost{border:1px solid var(--panel-line); color:var(--text-dark);}
+  .btn-ghost:hover{border-color:var(--gold); color:var(--gold);}
+
+  /* seal */
+  .seal-wrap{display:flex; justify-content:center; align-items:center; position:relative; height:320px;}
+  .seal{
+    width:260px; height:260px; border-radius:50%;
+    border:1px solid var(--panel-line);
+    display:flex; align-items:center; justify-content:center;
+    position:relative;
+  }
+  .seal-ring{
+    position:absolute; inset:14px; border-radius:50%;
+    animation:spin 32s linear infinite;
+  }
+  @keyframes spin{ to{ transform:rotate(360deg); } }
+  .seal-ring svg{width:100%; height:100%;}
+  .seal-core{
+    width:150px; height:150px; border-radius:50%; background:var(--panel);
+    border:1px solid var(--panel-line);
+    display:flex; align-items:center; justify-content:center;
+    font-family:var(--serif); font-weight:700; font-size:46px; color:var(--gold);
+  }
+
+  .hero-meta{
+    display:flex; gap:34px; margin-top:64px; padding-top:28px; border-top:1px solid var(--panel-line);
+    flex-wrap:wrap;
+  }
+  .hero-meta div{font-family:var(--mono); font-size:12px; color:var(--text-dark-muted);}
+  .hero-meta strong{display:block; color:var(--text-dark); font-family:var(--serif); font-size:26px; font-weight:600; margin-bottom:2px;}
+
+  /* ---------- SECTION shared ---------- */
+  section{padding:108px 0;}
+  @media (max-width:640px){ section{padding:72px 0;} }
+  .sec-head{max-width:640px; margin-bottom:56px;}
+  .sec-head h2{
+    font-family:var(--serif); font-weight:600; font-size:clamp(30px,4vw,44px);
+    margin:16px 0 0; line-height:1.12; letter-spacing:-.01em;
+  }
+  .on-dark .sec-head h2{color:var(--text-dark);}
+  .on-light .sec-head h2{color:var(--text-light);}
+
+  /* ---------- ABOUT ---------- */
+  .about{background:var(--paper);}
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start;}
+  @media (max-width:760px){ .about-grid{grid-template-columns:1fr; gap:36px;} }
+  @media (max-width:420px){ .about-stats{grid-template-columns:1fr;} }
+  .about p{font-size:16px; line-height:1.75; color:var(--text-light-muted); margin:0 0 20px;}
+  .about-stats{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--paper-line); border:1px solid var(--paper-line); border-radius:4px; overflow:hidden;}
+  .stat{background:var(--paper); padding:28px 24px;}
+  .stat strong{display:block; font-family:var(--serif); font-size:40px; color:var(--teal); font-weight:600;}
+  .stat span{font-size:12.5px; color:var(--text-light-muted); line-height:1.5; display:block; margin-top:6px;}
+
+  /* ---------- WHAT I DO ---------- */
+  .pillars{background:var(--ink);}
+  .pillar-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--panel-line); border:1px solid var(--panel-line); border-radius:4px; overflow:hidden;}
+  @media (max-width:900px){ .pillar-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){ .pillar-grid{grid-template-columns:1fr;} }
+  .pillar{background:var(--panel); padding:34px 26px; min-height:210px; display:flex; flex-direction:column; justify-content:space-between;}
+  .pillar-num{font-family:var(--mono); color:var(--text-dark-muted); font-size:12px;}
+  .pillar h3{font-family:var(--serif); color:var(--text-dark); font-size:20px; font-weight:600; margin:20px 0 8px;}
+  .pillar p{color:var(--text-dark-muted); font-size:13.5px; line-height:1.6; margin:0;}
+
+  /* ---------- CASE FILES ---------- */
+  .files{background:var(--paper);}
+  .file-tabs{display:flex; gap:2px; margin-bottom:0; flex-wrap:wrap;}
+  .file-tab{
+    font-family:var(--mono); font-size:12.5px; letter-spacing:.02em; color:var(--text-light-muted);
+    background:var(--paper-2); border:1px solid var(--paper-line); border-bottom:none;
+    padding:14px 20px; cursor:pointer; border-radius:4px 4px 0 0; position:relative; top:1px;
+  }
+  .file-tab.active{background:var(--ink); color:var(--gold); border-color:var(--ink);}
+  .file-panel-outer{border:1px solid var(--paper-line); border-radius:0 4px 4px 4px; background:var(--ink); padding:44px; position:relative;}
+  @media (max-width:640px){ .file-panel-outer{padding:28px 22px;} }
+  .file-panel{display:none;}
+  .file-panel.active{display:block;}
+  .file-head{display:flex; justify-content:space-between; align-items:flex-start; gap:20px; flex-wrap:wrap; border-bottom:1px solid var(--panel-line); padding-bottom:24px; margin-bottom:28px;}
+  .file-head h3{font-family:var(--serif); color:var(--text-dark); font-size:clamp(24px,3vw,32px); margin:6px 0 6px; font-weight:600;}
+  .file-head .tagline{color:var(--gold); font-family:var(--serif); font-style:italic; font-size:15px;}
+  .file-code{font-family:var(--mono); font-size:11px; color:var(--text-dark-muted); border:1px solid var(--panel-line); padding:6px 10px; border-radius:2px; white-space:nowrap;}
+  .file-body{display:grid; grid-template-columns:1fr 1fr; gap:36px;}
+  @media (max-width:760px){ .file-body{grid-template-columns:1fr;} }
+  .file-block h4{font-family:var(--mono); font-size:11.5px; letter-spacing:.1em; color:var(--gold); margin:0 0 12px;}
+  .file-block p{color:var(--text-dark-muted); font-size:14px; line-height:1.7; margin:0 0 14px;}
+  .tag-row{display:flex; flex-wrap:wrap; gap:8px;}
+  .tag{font-family:var(--mono); font-size:11.5px; color:var(--text-dark); background:rgba(255,255,255,.05); border:1px solid var(--panel-line); padding:6px 11px; border-radius:2px;}
+  .tag.teal{color:#7FD4C9; border-color:rgba(127,212,201,.3); background:var(--teal-soft);}
+  ul.plain{list-style:none; margin:0; padding:0;}
+  ul.plain li{color:var(--text-dark-muted); font-size:14px; line-height:1.75; padding-left:16px; position:relative;}
+  ul.plain li::before{content:"—"; position:absolute; left:0; color:var(--gold);}
+
+  .pillar-diagram{display:flex; flex-direction:column; gap:10px; margin-top:6px;}
+  .pd-card{background:var(--panel); border:1px solid var(--panel-line); border-radius:4px; padding:14px 16px; display:flex; align-items:center; gap:14px;}
+  .pd-dot{width:8px; height:8px; border-radius:50%; background:var(--gold); flex-shrink:0;}
+  .pd-card strong{color:var(--text-dark); font-family:var(--serif); font-size:14.5px; font-weight:600; display:block;}
+  .pd-card span{color:var(--text-dark-muted); font-size:12px;}
+
+  /* ---------- CAPABILITIES / TOOLKIT ---------- */
+  .cap{background:var(--ink);}
+  .cap-row{display:grid; grid-template-columns:180px 1fr; gap:24px; padding:22px 0; border-top:1px solid var(--panel-line);}
+  .cap-row:last-child{border-bottom:1px solid var(--panel-line);}
+  @media (max-width:640px){ .cap-row{grid-template-columns:1fr; gap:8px;} }
+  .cap-row h4{font-family:var(--mono); font-size:12px; letter-spacing:.1em; color:var(--gold); margin:0; text-transform:uppercase;}
+  .cap-row .tag-row .tag{background:transparent;}
+
+  .tools{margin-top:70px;}
+  .tool-group{margin-bottom:34px;}
+  .tool-group h4{font-family:var(--mono); font-size:11.5px; letter-spacing:.1em; color:var(--text-dark-muted); text-transform:uppercase; margin:0 0 14px;}
+
+  /* ---------- APPROACH ---------- */
+  .approach{background:var(--paper);}
+  .steps{display:grid; grid-template-columns:repeat(5,1fr); gap:0;}
+  @media (max-width:900px){ .steps{grid-template-columns:1fr 1fr;} }
+  @media (max-width:560px){ .steps{grid-template-columns:1fr;} }
+  .step{padding:0 20px 0 0; position:relative;}
+  .step-num{font-family:var(--serif); font-size:40px; color:var(--paper-line); font-weight:700; -webkit-text-stroke:1px var(--text-light-muted); color:transparent;}
+  .step h4{font-family:var(--serif); font-size:17px; font-weight:600; color:var(--text-light); margin:10px 0 8px;}
+  .step p{font-size:13px; color:var(--text-light-muted); line-height:1.6;}
+
+  /* ---------- HIGHLIGHTS ---------- */
+  .highlights{background:var(--ink);}
+  .hl-list{border-top:1px solid var(--panel-line);}
+  .hl-item{display:grid; grid-template-columns:64px 1fr; gap:20px; padding:24px 0; border-bottom:1px solid var(--panel-line); align-items:baseline;}
+  .hl-item span.n{font-family:var(--mono); color:var(--gold); font-size:13px;}
+  .hl-item p{margin:0; color:var(--text-dark); font-size:15.5px; line-height:1.6; max-width:760px;}
+
+  /* ---------- EDUCATION ---------- */
+  .edu{background:var(--paper);}
+  .edu-main{display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:22px 0; border-top:1px solid var(--paper-line); border-bottom:1px solid var(--paper-line);}
+  .edu-main strong{font-family:var(--serif); font-size:19px; font-weight:600;}
+  .edu-main span{color:var(--text-light-muted); font-size:13.5px;}
+  .cert-row{display:flex; justify-content:space-between; gap:20px; padding:16px 0; border-bottom:1px solid var(--paper-line); font-size:14px;}
+  .cert-row span:last-child{font-family:var(--mono); color:var(--gold); font-size:12.5px; white-space:nowrap;}
+
+  /* ---------- CONTACT ---------- */
+  .contact{background:var(--ink); text-align:left;}
+  .contact h2{
+    font-family:var(--serif); font-weight:600; color:var(--text-dark);
+    font-size:clamp(34px,5.5vw,64px); line-height:1.08; margin:18px 0 40px; max-width:820px; letter-spacing:-.01em;
+  }
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:40px;}
+  @media (max-width:760px){ .contact-grid{grid-template-columns:1fr;} }
+  .contact-list a{display:flex; justify-content:space-between; align-items:center; padding:16px 0; border-bottom:1px solid var(--panel-line); text-decoration:none; color:var(--text-dark); font-size:15px; transition:color .2s;}
+  .contact-list a:hover{color:var(--gold);}
+  .contact-list a .k{font-family:var(--mono); font-size:11.5px; color:var(--text-dark-muted); letter-spacing:.08em;}
+  .contact-note{color:var(--text-dark-muted); font-size:13.5px; line-height:1.7; max-width:380px;}
+
+  footer{background:var(--ink); border-top:1px solid var(--panel-line); padding:26px 0;}
+  .footer-row{display:flex; justify-content:space-between; align-items:center; font-family:var(--mono); font-size:11.5px; color:var(--text-dark-muted); flex-wrap:wrap; gap:10px;}
+
+  /* reveal */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  :focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <div class="nav-mark">Ayowole<span>.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Case Files</a></li>
+      <li><a href="#toolkit">Toolkit</a></li>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="#contact">Let's talk →</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Portfolio · Lagos, Nigeria</div>
+      <h1>Ayowole<br>Afolabi</h1>
+      <p class="role">A strategist who thinks like a creative.</p>
+      <p class="lead">Marketing & Communications Strategist with 7+ years across brand strategy, product marketing and integrated communications for fintech and financial services.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#work">View the case files</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>7+</strong>Years in fintech & financial marketing</div>
+        <div><strong>3</strong>Organizations led for</div>
+        <div><strong>1</strong>Digital bank built from zero</div>
+      </div>
+    </div>
+    <div class="seal-wrap">
+      <div class="seal">
+        <div class="seal-ring">
+          <svg viewBox="0 0 200 200">
+            <defs>
+              <path id="circlePath" d="M 100,100 m -78,0 a 78,78 0 1,1 156,0 a 78,78 0 1,1 -156,0" />
+            </defs>
+            <text font-family="IBM Plex Mono" font-size="8.6" letter-spacing="3" fill="#8B93A7">
+              <textPath href="#circlePath">BRAND · PRODUCT · CREATIVE · STRATEGY · BRAND · PRODUCT · CREATIVE · STRATEGY ·</textPath>
+            </text>
+          </svg>
+        </div>
+        <div class="seal-core">AA</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about on-light" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <div class="eyebrow">About</div>
+        <h2 style="margin-bottom:24px;">Strategy with a creative director's eye.</h2>
+        <p>Marketing and Communications professional with 7+ years of experience across brand strategy, product marketing, digital marketing and integrated communications for fintech and financial services.</p>
+        <p>I combine strategic thinking with hands-on creative execution — translating market insights into campaigns, product stories and visual experiences that help brands connect with people and grow.</p>
+      </div>
+      <div class="reveal about-stats">
+        <div class="stat"><strong>7+</strong><span>Years building brands & campaigns</span></div>
+        <div class="stat"><strong>3</strong><span>Organizations, one throughline</span></div>
+        <div class="stat"><strong>4</strong><span>Disciplines — strategy to execution</span></div>
+        <div class="stat"><strong>NG</strong><span>Based in Lagos, working with teams anywhere</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT I DO -->
+<section class="pillars on-dark">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">What I do</div>
+      <h2>Four disciplines,<br>one throughline.</h2>
+    </div>
+    <div class="pillar-grid reveal">
+      <div class="pillar">
+        <span class="pillar-num">01</span>
+        <div><h3>Brand Strategy</h3><p>Positioning, identity, messaging and brand architecture.</p></div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">02</span>
+        <div><h3>Product Marketing</h3><p>Go-to-market strategy, product storytelling and adoption campaigns.</p></div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">03</span>
+        <div><h3>Integrated Comms</h3><p>Campaigns across social, email, PR, events and offline channels.</p></div>
+      </div>
+      <div class="pillar">
+        <span class="pillar-num">04</span>
+        <div><h3>Creative Direction</h3><p>Concept development, visual storytelling, design and advertising.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE FILES -->
+<section class="files" id="work">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Selected work</div>
+      <h2>Case files</h2>
+    </div>
+
+    <div class="file-tabs reveal">
+      <button class="file-tab active" data-tab="atlas">FILE / ATLAS–01</button>
+      <button class="file-tab" data-tab="addosser">FILE / ADDOSSER–02</button>
+      <button class="file-tab" data-tab="zedswift">FILE / ZEDVANCE+SWIFTA–03</button>
+    </div>
+
+    <div class="file-panel-outer reveal">
+
+      <!-- ATLAS -->
+      <div class="file-panel active" id="atlas">
+        <div class="file-head">
+          <div>
+            <div class="eyebrow" style="margin-bottom:8px;">Addosser Group · Fintech</div>
+            <h3>Atlas Digital Bank</h3>
+            <div class="tagline">"Banking That Gives You More"</div>
+          </div>
+          <div class="file-code">STATUS: LIVE PRODUCT</div>
+        </div>
+        <div class="file-body">
+          <div class="file-block">
+            <h4>THE CHALLENGE</h4>
+            <p>Launch and grow a digital banking product in a crowded Nigerian fintech market against established players.</p>
+            <h4>MY ROLE</h4>
+            <div class="tag-row">
+              <span class="tag">Marketing Strategy</span>
+              <span class="tag">GTM Execution</span>
+              <span class="tag">Product Positioning</span>
+              <span class="tag">Social Strategy</span>
+              <span class="tag">Creative Direction</span>
+              <span class="tag">Campaign Development</span>
+            </div>
+            <h4 style="margin-top:22px;">CREATIVE OUTPUT</h4>
+            <ul class="plain">
+              <li>Documentary-style brand film & 14-shot production guide</li>
+              <li>30-second UGC-style advertisement</li>
+              <li>"Earn for Life" referral & Side Hustle campaign</li>
+              <li>SendGrid-ready HTML email templates, incl. bill-pay push</li>
+              <li>Four-week integrated email & social calendars</li>
+            </ul>
+          </div>
+          <div class="file-block">
+            <h4>THREE-PILLAR ACQUISITION FRAMEWORK</h4>
+            <div class="pillar-diagram">
+              <div class="pd-card"><span class="pd-dot"></span><div><strong>Community</strong><span>Peer networks & belonging</span></div></div>
+              <div class="pd-card"><span class="pd-dot"></span><div><strong>Rewards</strong><span>Lifetime referral earnings</span></div></div>
+              <div class="pd-card"><span class="pd-dot"></span><div><strong>Side Hustle</strong><span>Income-generating accounts</span></div></div>
+            </div>
+            <h4 style="margin-top:22px;">STRATEGIC WORK</h4>
+            <ul class="plain">
+              <li>Positioning & messaging across savings, lending, business banking and referral products</li>
+              <li>Executive-level social media strategy: personas, content pillars, influencer tiering, paid media, roadmap</li>
+              <li>Competitor analysis vs. <span class="tag teal" style="padding:2px 6px;">OPay</span> <span class="tag teal" style="padding:2px 6px;">PalmPay</span> <span class="tag teal" style="padding:2px 6px;">Kuda</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ADDOSSER -->
+      <div class="file-panel" id="addosser">
+        <div class="file-head">
+          <div>
+            <div class="eyebrow" style="margin-bottom:8px;">Addosser Investment Limited · 2022–Present</div>
+            <h3>Corporate & Integrated Communications</h3>
+            <div class="tagline">The parent group behind Atlas Digital Bank</div>
+          </div>
+          <div class="file-code">STATUS: ONGOING</div>
+        </div>
+        <div class="file-body">
+          <div class="file-block">
+            <h4>THE WORK</h4>
+            <p>Leading integrated marketing and communications across corporate and product lines — the connective tissue between Addosser's brand and everything it launches, including Atlas.</p>
+          </div>
+          <div class="file-block">
+            <h4>WORK ACROSS</h4>
+            <div class="tag-row">
+              <span class="tag">Corporate Communications</span>
+              <span class="tag">Executive Messaging</span>
+              <span class="tag">CSR Communications</span>
+              <span class="tag">Product Marketing</span>
+              <span class="tag">PR & Media Partnerships</span>
+              <span class="tag">Events & Offline Marketing</span>
+              <span class="tag">Internal Communications</span>
+              <span class="tag">Campaign Calendars & Briefs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZEDVANCE / SWIFTA -->
+      <div class="file-panel" id="zedswift">
+        <div class="file-head">
+          <div>
+            <div class="eyebrow" style="margin-bottom:8px;">2017–2022</div>
+            <h3>Zedvance & Swifta Systems</h3>
+            <div class="tagline">Building reach across technology and financial services</div>
+          </div>
+          <div class="file-code">STATUS: COMPLETE</div>
+        </div>
+        <div class="file-body">
+          <div class="file-block">
+            <h4>ZEDVANCE LIMITED — 2017–2020</h4>
+            <p>360-degree marketing strategies, digital campaigns, PR and agency management.</p>
+            <h4 style="margin-top:22px;">SWIFTA SYSTEMS & SERVICES — 2020–2022</h4>
+            <p>Product positioning, market expansion campaigns, paid advertising and email marketing.</p>
+          </div>
+          <div class="file-block">
+            <h4>THE THROUGHLINE</h4>
+            <p>Across both roles, the focus remained the same: sharpen the message, reach the right audience, and create marketing that moves people to action — the same instincts now applied at Atlas and Addosser.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CAPABILITIES -->
+<section class="cap on-dark">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Capabilities</div>
+      <h2>What I bring<br>to the table.</h2>
+    </div>
+    <div class="reveal">
+      <div class="cap-row">
+        <h4>Strategy</h4>
+        <div class="tag-row"><span class="tag">Marketing Strategy</span><span class="tag">Brand Strategy</span><span class="tag">GTM Strategy</span><span class="tag">Product Marketing</span><span class="tag">Competitive Analysis</span></div>
+      </div>
+      <div class="cap-row">
+        <h4>Communications</h4>
+        <div class="tag-row"><span class="tag">Integrated Marketing Comms</span><span class="tag">PR</span><span class="tag">Corporate Comms</span><span class="tag">Executive Comms</span><span class="tag">Stakeholder Management</span></div>
+      </div>
+      <div class="cap-row">
+        <h4>Creative</h4>
+        <div class="tag-row"><span class="tag">Creative Direction</span><span class="tag">Brand Identity</span><span class="tag">Graphic Design</span><span class="tag">Visual Storytelling</span><span class="tag">Art Direction</span><span class="tag">Motion Graphics</span><span class="tag">Storyboarding</span></div>
+      </div>
+      <div class="cap-row">
+        <h4>Channels</h4>
+        <div class="tag-row"><span class="tag">Social Media</span><span class="tag">Email Marketing</span><span class="tag">Digital Advertising</span><span class="tag">Events</span><span class="tag">Offline Marketing</span></div>
+      </div>
+    </div>
+
+    <div class="tools reveal" id="toolkit">
+      <div class="eyebrow" style="margin-bottom:26px;">The toolkit</div>
+      <div class="tool-group">
+        <h4>Design</h4>
+        <div class="tag-row"><span class="tag">Adobe Illustrator</span><span class="tag">Photoshop</span><span class="tag">InDesign</span><span class="tag">Figma</span><span class="tag">Canva</span><span class="tag">CorelDRAW</span></div>
+      </div>
+      <div class="tool-group">
+        <h4>Marketing & Analytics</h4>
+        <div class="tag-row"><span class="tag">Google Ads</span><span class="tag">Google Analytics</span><span class="tag">Meta Ads Manager</span><span class="tag">Mailchimp</span><span class="tag">SendGrid</span></div>
+      </div>
+      <div class="tool-group">
+        <h4>Productivity</h4>
+        <div class="tag-row"><span class="tag">Word</span><span class="tag">Excel</span><span class="tag">PowerPoint</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPROACH -->
+<section class="approach on-light" id="approach">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">My approach</div>
+      <h2>From insight to impact.</h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><span class="step-num">01</span><h4>Understand</h4><p>Research the audience, market and business challenge.</p></div>
+      <div class="step"><span class="step-num">02</span><h4>Find the insight</h4><p>Turn information into a clear human truth.</p></div>
+      <div class="step"><span class="step-num">03</span><h4>Build the strategy</h4><p>Define the positioning, message and route to market.</p></div>
+      <div class="step"><span class="step-num">04</span><h4>Make it matter</h4><p>Create work people notice, understand and act on.</p></div>
+      <div class="step"><span class="step-num">05</span><h4>Learn & optimise</h4><p>Measure performance and improve the next iteration.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section class="highlights on-dark">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">Career highlights</div>
+      <h2>Moments that mattered.</h2>
+    </div>
+    <div class="hl-list reveal">
+      <div class="hl-item"><span class="n">01</span><p>Led marketing communications strategy supporting the launch and growth of Atlas Digital Bank.</p></div>
+      <div class="hl-item"><span class="n">02</span><p>Built a strategic customer acquisition framework spanning Community, Rewards and Side Hustle.</p></div>
+      <div class="hl-item"><span class="n">03</span><p>Developed go-to-market campaigns for savings, lending, business banking and referral products.</p></div>
+      <div class="hl-item"><span class="n">04</span><p>Directed documentary-style advertising, UGC campaigns and brand storytelling.</p></div>
+      <div class="hl-item"><span class="n">05</span><p>Managed corporate communications, CSR communications and executive messaging.</p></div>
+      <div class="hl-item"><span class="n">06</span><p>Worked across marketing, creative, digital, PR and stakeholder management.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="edu">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:8px;">
+      <div class="eyebrow">Education & certifications</div>
+    </div>
+    <div class="reveal">
+      <div class="edu-main">
+        <strong>B.Tech, Industrial Design</strong>
+        <span>Federal University of Technology, Akure · 2010–2015</span>
+      </div>
+      <div class="cert-row"><span>Digital Advertising Certification</span><span>2024</span></div>
+      <div class="cert-row"><span>Marketing & Communications Certification — IBMI, Berlin</span><span>2020</span></div>
+      <div class="cert-row"><span>PSENSE Certificate — Poise Graduate Finishing Academy</span><span>2016–2017</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Get in touch</div>
+      <h2>Let's build something<br>people remember.</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="contact-list">
+        <a href="mailto:afolabiayowole@gmail.com"><span><span class="k">EMAIL</span><br>afolabiayowole@gmail.com</span><span>→</span></a>
+        <a href="tel:+2348077388036"><span><span class="k">PHONE</span><br>+234 807 738 8036</span><span>→</span></a>
+        <a href="https://linkedin.com/in/ayowoleafolabi" target="_blank" rel="noopener"><span><span class="k">LINKEDIN</span><br>linkedin.com/in/ayowoleafolabi</span><span>→</span></a>
+      </div>
+      <div>
+        <p class="contact-note">Based in Lagos, Nigeria — open to marketing strategy, product marketing and creative direction roles, as well as freelance brand and campaign projects.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <span>© 2026 Ayowole Afolabi</span>
+    <span>Marketing & Communications Strategist · Lagos, Nigeria</span>
+  </div>
+</footer>
+
+<script>
+  // mobile nav
+  const navToggle = document.getElementById('navToggle');
+  const navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // case file tabs
+  document.querySelectorAll('.file-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.file-tab').forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.file-panel').forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.tab).classList.add('active');
+    });
+  });
+
+  // scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); observer.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
