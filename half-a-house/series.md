@@ -1,6 +1,6 @@
 # Half a House (version: The Voicemail)
 USA | parts of 30-45 s | tool: vidIQ | budget: normal | score 32/35 (own scale)
-Status: twist ladder drafted, waiting for approval. Next: script for part 1.
+Status: twist ladder approved. Part 1 script drafted (ep01.md), waiting for approval. Next: choose the cast.
 
 ## Cast
 - Diane, 58, Ray's widow.
