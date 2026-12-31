@@ -1,6 +1,6 @@
 # Half a House (version: The Voicemail)
 USA | parts of 30-45 s | tool: vidIQ | budget: normal | score 32/35 (own scale)
-Status: cast pictures made (refs/diane.jpg, refs/tessa.jpg), waiting for approval. Next: test clip 1.
+Status: Diane approved. New softer Tessa made (refs/tessa.jpg), waiting for approval. Next: test clip 1 (36 credits).
 
 ## Cast
 - Diane, 58, Ray's widow.
