@@ -1,6 +1,6 @@
 # Half a House (version: The Voicemail)
 USA | parts of 30-45 s | tool: vidIQ | budget: normal | score 32/35 (own scale)
-Status: test clip 1 made (video/ep01/clip1.mp4, 480p draft), waiting for approval of faces and voices. Next: clips 2-4 with clip 1 attached. In the edit: trim the first 0.6 s, crop Diane tighter to hide the extra key at the frame edge.
+Status: clips 1-3 made and checked (video/ep01, 480p drafts). Next: clip 4 (prompt ready, 33 credits; 24 left, claim daily credits first), then the edit. In the edit: trim the first 0.6 s, tighten pauses in clip 3, crop closer on wide shots.
 
 ## Cast
 - Diane, 58, Ray's widow.
