@@ -1,6 +1,6 @@
 # Half a House (version: The Voicemail)
 USA | parts of 30-45 s | tool: vidIQ | budget: normal | score 32/35 (own scale)
-Status: twist ladder approved. Part 1 script drafted (ep01.md), waiting for approval. Next: choose the cast.
+Status: part 1 script approved, cast described. Next: approve and make the two cast pictures (24 credits).
 
 ## Cast
 - Diane, 58, Ray's widow.
@@ -23,3 +23,9 @@ Diane's kitchen, one continuous scene, the day after the funeral.
 2. Diane hid the letters. Last second: Diane's own voice on the voicemail, refusing to call for help.
 3. Diane admits she was there all night. Tessa starts to call the police. Last second: "Did you play it to the end?"
 4. Ray begged her not to call, and not to tell Tessa he gave up. Closed ending: the yellow room upstairs.
+
+## Choices made: cast and look
+- Diane: white American, flat ash-blonde bob, tired blue eyes, faded blue robe.
+- Tessa: Latina American, long dark hair, tired eyes, thrift-store blazer.
+- Style: real and ordinary. House: modest family home, worn wooden cabinets.
+- Video model: MiniMax H3 on vidIQ, 480p drafts at 3 credits a second (checked 2026-12-31).
