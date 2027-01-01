@@ -1,6 +1,6 @@
 # Half a House (version: The Voicemail)
 USA | parts of 30-45 s | tool: vidIQ | budget: normal | score 32/35 (own scale)
-Status: rough cut of clips 1-3 done (video/ep01/roughcut.mp4, built by cut.py, 29.8 s), waiting for notes. Clip 4 is scheduled for 2027-01-01 00:07 UTC (33 credits). Then: add clip 4, music and the grey PART 2 ending.
+Status: rough cut of clips 1-3 approved. Clip 4 made and checked (video/ep01/clip4.mp4), waiting for approval. Next: add clip 4 to cut.py, free music, grey PART 2 ending. 10 vidIQ credits left.
 
 ## Cast
 - Diane, 58, Ray's widow.
